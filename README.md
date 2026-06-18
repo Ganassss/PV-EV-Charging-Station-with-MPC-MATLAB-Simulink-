@@ -19,3 +19,4 @@ MATLAB | Simulink | MPC Toolbox | Power Electronics Modeling
 ## Outcomes
 - Demonstrated optimal energy dispatch under variable solar irradiance
 - Validated controller performance through simulation benchmarks
+
